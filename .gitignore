@@ -1,0 +1,14 @@
+# Dépendances
+node_modules/
+server/node_modules/
+mobile/node_modules/
+
+# Fichiers générés par Expo
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+
+# Logs et secrets
+*.log
+.env
+.DS_Store
