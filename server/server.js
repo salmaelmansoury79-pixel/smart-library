@@ -113,6 +113,10 @@ app.patch('/loans/:id/return', (req, res) => {
   loan.returnDate = new Date().toISOString().split('T')[0];
   res.json(loan);
 });
+// GET health check
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok', booksCount: books.length, loansCount: loans.length });
+});
 
 const PORT = 3000;
 app.listen(PORT, () => console.log(`SmartLibrary API running on http://localhost:${PORT}`));
